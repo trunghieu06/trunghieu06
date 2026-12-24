@@ -1,47 +1,36 @@
-# Hi there, I'm Trung Hieu 👋
+<img src="./assets/name.svg" width="100%" alt="Tran Trung Hieu, in pixel letters, with a breadth-first search flooding around them">
 
-[![GitHub followers](https://img.shields.io/github/followers/trunghieu06?label=Follow&style=social)](https://github.com/trunghieu06?tab=followers)
-[![Linkedin: trunghieu06](https://img.shields.io/badge/-trunghieu06-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/trunghieu06/)](https://www.linkedin.com/in/trunghieu06/)
-[![GitHub trunghieu06](https://img.shields.io/github/stars/trunghieu06?affiliations=OWNER%2CCOLLABORATOR&style=social)](https://github.com/trunghieu06)
+AI student at HCMUS, K24. The blue wave above is a real breadth-first search looking for a way around my name. I like algorithms you can watch, and models small enough to run on a chip.
 
-Welcome to my GitHub profile! I am a passionate AI Engineer with a keen interest in building scalable and efficient models. Here you'll find a collection of my projects and contributions.
+<img src="./assets/projects.svg" alt="Projects">
 
-## 🚀 About Me
+**[MeloTTS-ZH](https://github.com/trunghieu06/melotts-zh)**<br>
+Mandarin text-to-speech on a Qualcomm IQ-9075 NPU. Split into static blocks, then quantized.
 
-- 🌱 I’m currently learning **Artificial Intelligence**
-- 👯 I’m looking to collaborate on **open source projects**
-- 💬 Ask me about **machine learning, algorithms, and data structures**
-- 📫 Reach me at: **tth696969@gmail.com**
-- 😄 Pronouns: **he/him**
+**[SDFT reproduction](https://github.com/24122040-kin/distillation_enables_continual_learning_hcmus)** (team)<br>
+A 2026 continual learning paper, re-implemented on Qwen2.5-7B. Our SDFT beat plain fine-tuning by 4.7 points on Science Q&A.
 
-## 🛠️ Technologies & Tools
+**[Griductive Solver](https://github.com/LGKAI/Griductive-Solver)** (pair)<br>
+A deduction game agent that never guesses. The SAT solver is written from scratch.
 
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![VS Code](https://img.shields.io/badge/-VS%20Code-333333?style=flat&logo=visual-studio-code)
-![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=cplusplus)
-![HTML](https://img.shields.io/badge/-HTML-333333?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=css3)
+**[Hán–Việt corpus](https://github.com/pckhoa206/OCR_NLP)** (team)<br>
+1,600 scanned pages of literature turned into 9,013 aligned pairs.
 
-## 📫 Contact Me
+**[AI Expense Manager](https://github.com/trunghieu06/expense-manager)**<br>
+Type a sentence or scan a receipt. Llama 3 files the expense.
 
-- **LinkedIn**: [https://www.linkedin.com/in/trunghieu06/](https://www.linkedin.com/in/trunghieu06/)
-- **Email**: [tth696969@gmail.com](mailto:tth696969@gmail.com)
+**[Mitosis Simulation](https://github.com/trunghieu06/MitosisSimulation)**<br>
+Cells that move, grow and divide, in Pygame.
 
-## 📚 Projects
+<img src="./assets/medals.svg" alt="Medals">
 
-Here are some of the projects I've been working on:
+Gold, ICPC Vietnam 2026, Southern Round<br>
+Bronze, ICPC Vietnam 2026, National Round
 
-### Introduce to Computer Vision (using lib cv2)
-Face recognition, Count fingers, Adjust volume with hand gestures
+<img src="./assets/race.svg" width="100%" alt="BFS, DFS and A* racing through the same maze. A* finishes first with 149 cells visited, DFS visits 224 and BFS visits 329.">
 
-### Pikachu Game (final project for Basics of programming - my subject at universtiy)
-Familiar game with new feature: **choose character** 
+Same maze, three searches. A* wins. DFS gets there second, but takes the scenic route: 77 steps instead of 61.
 
----
+<img src="./assets/contact.svg" alt="Contact">
 
-Feel free to check out the rest of my repositories for more projects!
-
----
-
-⭐️ From [trunghieu06](https://github.com/trunghieu06)
+[tth696969@gmail.com](mailto:tth696969@gmail.com) · [LinkedIn](https://www.linkedin.com/in/trunghieu06/)
